@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  pack-buffer:
+    build: .
+    container_name: pack-buffer
+    ports:
+      - "8100:8100"
+    restart: unless-stopped
+
